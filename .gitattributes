@@ -1,5 +1,3 @@
-# В PowerShell в корне проекта:
-@"
 * text=auto
 *.tsx text eol=lf
 *.ts text eol=lf
@@ -8,4 +6,3 @@
 *.md text eol=lf
 *.sh text eol=lf
 *.bat text eol=crlf
-"@ | Out-File -Encoding UTF8 .gitattributes
