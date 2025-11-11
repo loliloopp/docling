@@ -1,0 +1,146 @@
+/* Global Styles */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Section Cards */
+.section-card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.section-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Upload Section */
+.upload-section {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.upload-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+}
+
+/* Processing Section */
+.processing-section {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.processing-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f0f8ff 100%);
+  border-left: 4px solid #667eea;
+}
+
+.processing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.reset-button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.reset-button:hover {
+  background: #ff5252;
+  transform: scale(1.1);
+}
+
+/* Stats Section */
+.stats-section {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.stats-card {
+  background: linear-gradient(135deg, #ffffff 0%, #fef5e7 100%);
+  border-left: 4px solid #f39c12;
+  position: sticky;
+  top: 24px;
+}
+
+/* Section Titles */
+.section-title {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3436;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .upload-section {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .processing-section {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .stats-section {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .stats-card {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-card {
+    padding: 20px;
+  }
+
+  .section-title {
+    font-size: 16px;
+  }
+
+  .main-grid {
+    gap: 16px;
+  }
+}

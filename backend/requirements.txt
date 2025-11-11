@@ -1,0 +1,13 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+docling>=2.61.1
+docling-core>=2.50.1
+docling-parse>=4.7.0
+pandas>=2.2.0
+openpyxl>=3.1.5
+python-dotenv>=1.0.0
+numpy>=2.0.0
+python-docx>=0.8.11
